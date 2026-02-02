@@ -18,7 +18,7 @@ After checking my profile, Claude found that Substack doesn't expose your full s
 
 Since auto-scraping my Substack profile wasn't possible, I took **4 screenshots** of my subscriptions page from substack.com/settings and pasted them in. Claude Code read all 66 newsletter names from the images.
 
-It then spent several rounds of web searches resolving each newsletter name to its actual Substack URL (e.g., "Noahpinion" → `noahpinion.substack.com`, "The Curiosity Chronicle" → `sahilbloom.substack.com`). It resolved 57 automatically and asked me about 9 ambiguous ones. I provided 3 URLs it couldn't find and told it to drop the other 6, landing at **59 feeds**.
+It then spent several rounds of web searches resolving each newsletter name to its actual Substack URL. It resolved 57 automatically and asked me about 9 ambiguous ones. I provided 3 URLs it couldn't find and told it to drop the other 6, landing at **59 feeds**.
 
 ### Summary Format
 
@@ -36,11 +36,7 @@ Options were email, markdown file, or both. I chose **email digest** — same ap
 
 ### Scheduling
 
-Claude suggested **8:30 AM** to arrive right after my 8:00 AM productivity tracker email. Two back-to-back morning digests.
-
-### Paid vs. Free Treatment
-
-Claude asked if my 2 paid subscriptions (Economic Forces, The Free Press) should get special treatment. I said **treat all equally**.
+Claude suggested **8:30 AM** to arrive right after my 8:00 AM AI productivity tracker email. Two back-to-back morning digests.
 
 ---
 
@@ -100,19 +96,3 @@ Everything else is Python standard library (threading, email, json, etc.).
 
 ---
 
-## First Run
-
-The first test run found **11 new posts** in the last 24 hours from: Blacklisted, The Curiosity Chronicle, DeLong's Grasping Reality, AI as Normal Technology, AI Supremacy, Free Systems, Exponential View (2 posts), Phillips's Newsletter, Open Questions, and Noahpinion.
-
-Claude summarized all 11 and the email arrived within seconds.
-
----
-
-## My Morning Briefing
-
-| Time | Digest |
-|------|--------|
-| 8:00 AM | **AI Productivity Tracker** — academic papers & economic data on AI's impact |
-| 8:30 AM | **Substack Digest** — summaries of new posts from 59 newsletters |
-
-Both built with Claude Code. Total time from idea to working daily email: one conversation.
